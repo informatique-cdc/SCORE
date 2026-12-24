@@ -51,6 +51,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added upper bound on `django-allauth` (`>=65.0,<67`)
 - Added `faker` to dev dependencies
 
+### Fixed
+- ZIP upload, SharePoint and Confluence connectors are now registered at startup, so ingestion no longer fails with "Unknown connector type" ([#18](https://github.com/informatique-cdc/SCORE/issues/18))
+
 ## [0.1.0] - 2025-12-01
 
 ### Added
